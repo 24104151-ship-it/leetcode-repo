@@ -1,4 +1,4 @@
-// Last updated: 10/12/2026, 14:11:17
+// Last updated: 10/12/2026, 14:12:03
 1class Solution {
 2    public void reverseString(char[] s) {
 3        int left=0;
