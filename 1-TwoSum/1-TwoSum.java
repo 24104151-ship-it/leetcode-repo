@@ -1,4 +1,4 @@
-// Last updated: 15/12/2026, 21:19:00
+// Last updated: 15/12/2026, 21:24:56
 1class Solution{
 2    public int[] twoSum(int[] arr, int target){
 3        for(int i=0;i<arr.length;i++){
