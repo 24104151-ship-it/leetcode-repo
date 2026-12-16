@@ -1,4 +1,4 @@
-// Last updated: 16/12/2026, 09:49:40
+// Last updated: 16/12/2026, 09:50:16
 1class Solution {
 2    public int heightChecker(int[] heights) {
 3        int[] expect=heights.clone();
