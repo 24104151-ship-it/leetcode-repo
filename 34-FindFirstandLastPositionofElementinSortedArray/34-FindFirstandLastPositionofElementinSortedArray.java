@@ -1,4 +1,4 @@
-// Last updated: 17/12/2026, 21:35:35
+// Last updated: 17/12/2026, 21:54:12
 1
 2
 3class Solution {
@@ -18,38 +18,41 @@
 17
 18            if (nums[mid] == target) {
 19                first = mid;
-20                right = mid - 1;
-21            }
-22            else if (nums[mid] < target) {
-23                left = mid + 1;
-24            }
-25            else {
-26                right = mid - 1;
-27            }
-28        }
-29
-30        // Reset pointers
-31        left = 0;
-32        right = nums.length - 1;
-33
-34        // Find last occurrence
-35        while (left <= right) {
-36
-37            int mid = left + (right - left) / 2;
+20                right=mid-1;
+21
+22                
+23            }
+24            else if (nums[mid] < target) {
+25                left = mid + 1;
+26            }
+27            else {
+28                right = mid - 1;
+29            }
+30        }
+31
+32        // Reset pointers
+33        left = 0;
+34        right = nums.length - 1;
+35
+36        // Find last occurrence
+37        while (left <= right) {
 38
-39            if (nums[mid] == target) {
-40                last = mid;
-41                left = mid + 1;
-42            }
-43            else if (nums[mid] < target) {
-44                left = mid + 1;
+39            int mid = left + (right - left) / 2;
+40
+41            if (nums[mid] == target) {
+42                last = mid;
+43               left =mid+1;
+44            
 45            }
-46            else {
-47                right = mid - 1;
+46            else if (nums[mid] < target) {
+47                left = mid + 1;
 48            }
-49        }
-50
-51        return new int[]{first, last};
-52    }
-53}
-54
+49            else {
+50                right = mid - 1;
+51            }
+52        }
+53
+54        return new int[]{first, last};
+55    }
+56}
+57
